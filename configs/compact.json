@@ -1,0 +1,15 @@
+{
+  "id": "unified_packed4",
+  "index": "data/processed/indexes/compact/compact_exact_986271b7a671283f19.npz",
+  "runtime": {
+    "name": "compact_exact",
+    "mode": "sparse",
+    "leaf": "int4",
+    "route": "entry",
+    "hybrid": true,
+    "packed": "buffer",
+    "contiguous": true,
+    "source": "hier_int4_buffered",
+    "compact": true
+  }
+}

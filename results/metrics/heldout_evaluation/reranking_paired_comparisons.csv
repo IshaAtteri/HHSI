@@ -1,0 +1,10 @@
+configuration,condition,baseline,baseline_condition,metric,questions,delta_pp,ci_low_pp,ci_high_pp
+fast,cross_encoder,fast,original,recall,706,14.789896128423038,12.641643059490084,17.08008734655335
+fast,cross_encoder,fast,original,all_hop_coverage,706,12.889518413597735,9.91501416430595,15.722379603399434
+fast,cross_encoder,fast,original,mrr,706,17.93521516255227,14.590179414542021,21.13330045190881
+control_flat_bge,cross_encoder,control_flat_bge,original,recall,706,14.21152030217186,11.96854343720491,16.395774315391876
+control_flat_bge,cross_encoder,control_flat_bge,original,all_hop_coverage,706,12.039660056657224,9.206798866855523,14.872521246458922
+control_flat_bge,cross_encoder,control_flat_bge,original,mrr,706,15.820518008903278,12.567533387292595,18.94487302711453
+fast,cross_encoder,control_flat_bge,cross_encoder,recall,706,0.0,-0.8855642115203023,0.9206798866855523
+fast,cross_encoder,control_flat_bge,cross_encoder,all_hop_coverage,706,0.0,-1.41643059490085,1.41643059490085
+fast,cross_encoder,control_flat_bge,cross_encoder,mrr,706,0.5670781060299473,-0.30878608525563206,1.5589167678402789

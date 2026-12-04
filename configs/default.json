@@ -1,0 +1,45 @@
+{
+  "default": "fast",
+  "capacity": 128,
+  "capacities": [
+    32,
+    64,
+    128
+  ],
+  "corpus": "data/raw/corpus.json",
+  "passages": "data/processed/multihoprag_passages.jsonl",
+  "embeddings": "data/processed/embeddings/multihoprag_bge_base_v1_5.npy",
+  "entities": "data/processed/entities/multihoprag_entities.jsonl",
+  "preprocessing": {
+    "max_tokens": 256,
+    "overlap_tokens": 32
+  },
+  "encoder": {
+    "name": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "dimensions": 768,
+    "normalization": "L2",
+    "cpu_threads": 4
+  },
+  "ner": {
+    "model": "en_core_web_sm",
+    "batch_size": 64
+  },
+  "construction": {
+    "semantic_weight": 0.7,
+    "linkage": "complete",
+    "contraction": "A2",
+    "percentile": 45,
+    "max_branching": 32,
+    "requested_topics": 256
+  },
+  "routing": {
+    "rare_keys": 4,
+    "postings_per_key": 8,
+    "stored_topic_postings": 24,
+    "fallback_with_entities": 8,
+    "fallback_without_entities": 16,
+    "entity_weight": 0.15,
+    "max_topics": 16
+  }
+}

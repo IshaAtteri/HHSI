@@ -1,0 +1,31 @@
+{
+    "control_flat_bge":  {
+                             "id":  "control_flat_bge",
+                             "index":  "data/processed/indexes/baselines/flat_bge_66c59f4e91e6af2985.npz",
+                             "runtime":  {
+                                             "name":  "flat_bge",
+                                             "mode":  "flat",
+                                             "leaf":  "float",
+                                             "route":  "flat"
+                                         }
+                         },
+    "control_flat_hybrid":  {
+                                "id":  "control_flat_hybrid",
+                                "index":  "data/processed/indexes/baselines/flat_hybrid_8ace65166e5e039827.npz",
+                                "runtime":  {
+                                                "name":  "flat_hybrid",
+                                                "mode":  "flat",
+                                                "leaf":  "float",
+                                                "route":  "flat",
+                                                "hybrid":  true
+                                            }
+                            },
+    "bm25":  {
+                 "id":  "bm25",
+                 "parameters":  {
+                                    "k1":  1.5,
+                                    "b":  0.75,
+                                    "epsilon":  0.25
+                                }
+             }
+}

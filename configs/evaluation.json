@@ -1,0 +1,6 @@
+{
+    "split":  "data/processed/evaluation/split.json",
+    "alignments":  "data/processed/evaluation/alignments.jsonl",
+    "development_queries":  "data/processed/evaluation/development_queries.jsonl",
+    "query_features":  "data/processed/architecture_query_cache"
+}

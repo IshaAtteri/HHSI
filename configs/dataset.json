@@ -1,0 +1,7 @@
+{
+  "dataset": "yixuantt/MultiHopRAG",
+  "authors": ["Yixuan Tang", "Yi Yang"],
+  "revision": "71ac0d0bd1f951d2d6b70311f7d2ae404e1ffa82",
+  "license": "ODC-By-1.0",
+  "source": "https://huggingface.co/datasets/yixuantt/MultiHopRAG"
+}

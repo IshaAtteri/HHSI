@@ -1,0 +1,13 @@
+{
+  "dataset": "HotpotQA",
+  "split": "distractor validation",
+  "requested_capacity": 128,
+  "questions": 128,
+  "fast_median_returned": 59.5,
+  "fast_recall": 0.98046875,
+  "fast_all_hop": 0.9609375,
+  "flat_matched_recall": 0.99609375,
+  "flat_matched_all_hop": 0.9921875,
+  "flat_128_recall": 0.99609375,
+  "flat_128_all_hop": 0.9921875
+}

@@ -1,0 +1,14 @@
+{
+  "id": "unified_residual4",
+  "index": "data/processed/indexes/balanced/compact_residual4_ff8e3c4bb158340126.npz",
+  "runtime": {
+    "name": "compact_residual4",
+    "mode": "sparse",
+    "leaf": "residual4",
+    "route": "entry",
+    "hybrid": true,
+    "source": "hier_residual4",
+    "compact": true,
+    "packed": "buffer"
+  }
+}

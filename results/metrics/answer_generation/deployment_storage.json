@@ -1,0 +1,15 @@
+{
+  "components_bytes": {
+    "answer_model": 1117320736,
+    "reranker": 302189517,
+    "query_encoder": 438899684,
+    "ner": 15241693,
+    "passage_records": 9812134,
+    "entity_records": 8304592,
+    "gguf_runtime": 97702400
+  },
+  "totals_bytes": {
+    "fast": 1996681767,
+    "control_flat_bge": 2010368708
+  }
+}

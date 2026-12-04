@@ -1,0 +1,677 @@
+{"question_id": "q_0005", "entities": ["fortune and techcrunch"]}
+{"question_id": "q_0017", "entities": ["google", "techcrunch", "the verge on google's"]}
+{"question_id": "q_0023", "entities": ["the independent - life and style's"]}
+{"question_id": "q_0027", "entities": ["amazon", "techcrunch", "tiktok"]}
+{"question_id": "q_0028", "entities": ["asia pacific", "cnbc", "fortune on the", "latin america", "nike", "u.s", "world business news"]}
+{"question_id": "q_0036", "entities": ["caesars sportsbook", "sporting news"]}
+{"question_id": "q_0041", "entities": ["argentina", "ireland", "south africa", "sydney", "the all blacks", "the all blacks in christchurch", "the independent - sports"]}
+{"question_id": "q_0042", "entities": ["fortune", "ftx", "gary wang", "matt huang", "sam altman", "techcrunch"]}
+{"question_id": "q_0053", "entities": ["google", "google search", "techcrunch", "the verge on apple's"]}
+{"question_id": "q_0056", "entities": ["sporting news"]}
+{"question_id": "q_0057", "entities": ["sporting news", "vermont"]}
+{"question_id": "q_0059", "entities": ["apple", "engadget", "iphones", "techcrunch"]}
+{"question_id": "q_0063", "entities": ["eu", "european", "israel", "palestinian", "techcrunch"]}
+{"question_id": "q_0064", "entities": ["cnbc", "fortune", "ftx", "jane street", "paradigm", "techcrunch", "world business news"]}
+{"question_id": "q_0067", "entities": ["sporting news"]}
+{"question_id": "q_0071", "entities": ["fantasy", "jordan love", "kirk cousins", "sporting news"]}
+{"question_id": "q_0073", "entities": ["josh dobbs", "kirk cousins", "sporting news", "the minnesota vikings"]}
+{"question_id": "q_0076", "entities": ["music business worldwide", "sony", "wired"]}
+{"question_id": "q_0078", "entities": ["fortune, the verge", "ftx", "techcrunch"]}
+{"question_id": "q_0080", "entities": ["android", "techcrunch"]}
+{"question_id": "q_0082", "entities": ["martin scorsese", "polygon", "the independent - life and style", "tiktok"]}
+{"question_id": "q_0083", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0084", "entities": ["sporting news", "the 'monday night football", "the minnesota vikings"]}
+{"question_id": "q_0085", "entities": ["fortune", "openai", "sam altman", "sam altman's"]}
+{"question_id": "q_0086", "entities": ["google", "techcrunch"]}
+{"question_id": "q_0090", "entities": ["android", "google", "techcrunch"]}
+{"question_id": "q_0091", "entities": ["barbarian", "sorcerer"]}
+{"question_id": "q_0092", "entities": ["israel", "paddy cosgrave's", "techcrunch"]}
+{"question_id": "q_0107", "entities": ["techcrunch"]}
+{"question_id": "q_0117", "entities": ["taylor swift's", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_0126", "entities": ["arrowhead stadium", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_0127", "entities": ["fox news - health", "the independent - life and style"]}
+{"question_id": "q_0130", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0135", "entities": ["cnbc", "ftx", "techcrunch"]}
+{"question_id": "q_0136", "entities": ["cowboys", "sporting news", "the san francisco 49ers"]}
+{"question_id": "q_0138", "entities": ["the sydney morning herald"]}
+{"question_id": "q_0140", "entities": ["sporting news", "tyreek hill", "tyreek hill's"]}
+{"question_id": "q_0147", "entities": ["ai", "fortune", "openai", "techcrunch"]}
+{"question_id": "q_0151", "entities": ["the independent - life and style"]}
+{"question_id": "q_0152", "entities": ["techcrunch"]}
+{"question_id": "q_0153", "entities": ["gemini ultra", "google", "techcrunch"]}
+{"question_id": "q_0157", "entities": ["sporting news"]}
+{"question_id": "q_0161", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0162", "entities": ["ai", "sam altman", "sam altman's", "techcrunch"]}
+{"question_id": "q_0165", "entities": ["nba rookie", "sporting news"]}
+{"question_id": "q_0174", "entities": ["sporting news", "sportsbooks", "the year odds"]}
+{"question_id": "q_0175", "entities": ["prisoner", "the crimson tide", "the new york times", "the sydney morning herald"]}
+{"question_id": "q_0184", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0191", "entities": ["techcrunch"]}
+{"question_id": "q_0192", "entities": ["sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0193", "entities": ["alexa", "pokémon", "techcrunch", "verge"]}
+{"question_id": "q_0195", "entities": ["ai", "gpt-4", "techcrunch"]}
+{"question_id": "q_0201", "entities": ["amazon", "cnbc", "the sydney morning herald", "world business news"]}
+{"question_id": "q_0203", "entities": ["techcrunch"]}
+{"question_id": "q_0206", "entities": ["fortune of using a", "techcrunch"]}
+{"question_id": "q_0207", "entities": ["fortune", "moungi bawendi's", "science news for students"]}
+{"question_id": "q_0209", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_0210", "entities": ["alameda research", "caroline ellison", "fortune, the verge", "jane street", "techcrunch"]}
+{"question_id": "q_0215", "entities": ["techcrunch"]}
+{"question_id": "q_0216", "entities": ["jackjumpers", "pakistan", "the 'sporting news"]}
+{"question_id": "q_0217", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_0218", "entities": ["biden", "engadget", "yahoo news"]}
+{"question_id": "q_0223", "entities": ["fortune, the verge", "ftx", "techcrunch"]}
+{"question_id": "q_0227", "entities": ["business today", "fortune on the situation", "gaza", "israel"]}
+{"question_id": "q_0230", "entities": ["argentina", "springboks", "the all blacks"]}
+{"question_id": "q_0231", "entities": ["fortune", "techcrunch", "warren buffet"]}
+{"question_id": "q_0234", "entities": ["live science: the most interesting articles"]}
+{"question_id": "q_0245", "entities": ["cyril baille", "guardian", "italy", "jonathan danty's", "sporting news", "t.j. hockenson"]}
+{"question_id": "q_0248", "entities": ["nba", "sporting news"]}
+{"question_id": "q_0254", "entities": ["guardian", "meta", "palestinians", "techcrunch"]}
+{"question_id": "q_0255", "entities": ["england", "india", "the world cup"]}
+{"question_id": "q_0259", "entities": ["asia pacific", "cnbc", "latin america", "nike", "the sydney morning herald", "world business news"]}
+{"question_id": "q_0260", "entities": ["chelsea", "cole palmer", "tessa wullaert"]}
+{"question_id": "q_0268", "entities": ["openai", "techcrunch"]}
+{"question_id": "q_0269", "entities": ["alameda", "ftx", "jane street"]}
+{"question_id": "q_0283", "entities": ["alameda research", "ftx", "techcrunch"]}
+{"question_id": "q_0285", "entities": ["five nights", "fox news - lifestyle", "freddy", "polygon"]}
+{"question_id": "q_0290", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_0297", "entities": ["falun gong", "hacker news", "zee business"]}
+{"question_id": "q_0298", "entities": ["ftx", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_0302", "entities": ["alameda research", "caroline ellison", "ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0306", "entities": ["polygon", "spider-man", "the independent - life and style"]}
+{"question_id": "q_0308", "entities": ["guardian", "manchester united", "sporting news"]}
+{"question_id": "q_0309", "entities": ["ai", "engadget", "openai", "techcrunch"]}
+{"question_id": "q_0310", "entities": ["techcrunch"]}
+{"question_id": "q_0323", "entities": ["caring contacts", "fox news - health", "jada pinkett smith", "nebraska", "the independent - life and style", "will smith"]}
+{"question_id": "q_0332", "entities": ["paradigm", "techcrunch"]}
+{"question_id": "q_0333", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_0335", "entities": ["guardian", "reece james", "sky sports", "the new york times", "the premier league", "todd boehly's", "u.s"]}
+{"question_id": "q_0339", "entities": ["google", "google search", "techcrunch", "the verge on apple's"]}
+{"question_id": "q_0340", "entities": ["meta", "ofcom", "techcrunch", "verge"]}
+{"question_id": "q_0344", "entities": ["federal reserve", "fortune"]}
+{"question_id": "q_0345", "entities": ["bipartisan", "fortune", "house", "jim jordan", "patrick mchenry", "republicans"]}
+{"question_id": "q_0348", "entities": ["ai", "gpt-4", "techcrunch", "turbo api"]}
+{"question_id": "q_0351", "entities": ["a.j. dillon", "chiefs", "jaguars", "saints", "sporting news", "the sporting news"]}
+{"question_id": "q_0354", "entities": ["cyberghost", "engadget", "keep labs", "techcrunch"]}
+{"question_id": "q_0358", "entities": ["techcrunch"]}
+{"question_id": "q_0360", "entities": ["britney spears", "guardian", "the independent - life and style"]}
+{"question_id": "q_0363", "entities": ["aboriginal", "age", "guardian"]}
+{"question_id": "q_0366", "entities": ["chiefs", "jaguars", "jets", "patrick mahomes", "saints", "sporting news"]}
+{"question_id": "q_0378", "entities": ["betrivers", "sporting news"]}
+{"question_id": "q_0380", "entities": ["epic", "google", "techcrunch"]}
+{"question_id": "q_0382", "entities": ["ai", "fortune and techcrunch"]}
+{"question_id": "q_0384", "entities": ["scott hurff's", "techcrunch"]}
+{"question_id": "q_0386", "entities": []}
+{"question_id": "q_0387", "entities": ["apple", "epic games", "techcrunch"]}
+{"question_id": "q_0391", "entities": ["the 'sporting news"]}
+{"question_id": "q_0394", "entities": ["epic games", "google", "techcrunch", "the verge on the epic"]}
+{"question_id": "q_0395", "entities": ["china", "japan", "techcrunch", "the financial times"]}
+{"question_id": "q_0396", "entities": ["adam yedidia", "alameda", "fortune and techcrunch", "ftx", "jane street"]}
+{"question_id": "q_0398", "entities": ["juan soto", "jung hoo lee", "sporting news"]}
+{"question_id": "q_0399", "entities": ["techcrunch"]}
+{"question_id": "q_0400", "entities": ["guardian", "shai hope's", "t20", "the west indies v england"]}
+{"question_id": "q_0409", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0410", "entities": ["denny hamlin", "the 'essentially sports", "the 'new jersey devils", "the 'sporting news"]}
+{"question_id": "q_0411", "entities": ["sporting news", "the nba rookie"]}
+{"question_id": "q_0415", "entities": ["ai", "gemini", "gpt-4", "techcrunch"]}
+{"question_id": "q_0422", "entities": ["alameda research", "ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0426", "entities": ["cnbc", "cyber monday", "kindle", "world business news"]}
+{"question_id": "q_0430", "entities": ["activitypub", "flipboard", "techcrunch"]}
+{"question_id": "q_0431", "entities": ["techcrunch"]}
+{"question_id": "q_0434", "entities": ["caroline ellison", "sam bankman-fried", "sam bankman-fried's", "sbf", "techcrunch"]}
+{"question_id": "q_0439", "entities": ["alameda research", "fortune", "ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0441", "entities": ["gemini pro's", "openai", "techcrunch"]}
+{"question_id": "q_0453", "entities": ["meta", "palestinian", "techcrunch"]}
+{"question_id": "q_0459", "entities": ["european", "guardian", "manchester city's", "manchester united's", "the 'sporting news"]}
+{"question_id": "q_0464", "entities": ["techcrunch"]}
+{"question_id": "q_0469", "entities": ["techcrunch", "verge"]}
+{"question_id": "q_0472", "entities": ["techcrunch"]}
+{"question_id": "q_0478", "entities": ["ftx", "jane street", "techcrunch", "the verge, fortune"]}
+{"question_id": "q_0479", "entities": ["openai", "techcrunch"]}
+{"question_id": "q_0482", "entities": ["gemini pro's", "openai", "techcrunch"]}
+{"question_id": "q_0484", "entities": ["fortune and techcrunch", "warren buffet"]}
+{"question_id": "q_0490", "entities": ["sam bankman-fried", "techcrunch"]}
+{"question_id": "q_0492", "entities": ["fortune, techcrunch"]}
+{"question_id": "q_0493", "entities": ["fortune", "techcrunch", "the verge"]}
+{"question_id": "q_0494", "entities": ["elon musk", "techcrunch"]}
+{"question_id": "q_0498", "entities": ["fox news - health", "glp-1", "influenza"]}
+{"question_id": "q_0504", "entities": ["nba rookie", "sporting news"]}
+{"question_id": "q_0513", "entities": ["alameda research", "ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0516", "entities": ["age", "donald trump", "donald trump's", "fortune on september 26, 2023", "trump tower"]}
+{"question_id": "q_0517", "entities": ["ai", "fortune and", "openai", "techcrunch"]}
+{"question_id": "q_0518", "entities": ["fortune", "kevin mccarthy", "patrick mchenry"]}
+{"question_id": "q_0523", "entities": ["michigan", "seahawks", "sporting news", "thanksgiving", "the san francisco 49ers", "the wolverines"]}
+{"question_id": "q_0526", "entities": ["gemini ultra", "google", "techcrunch"]}
+{"question_id": "q_0529", "entities": ["the independent - life and style", "time"]}
+{"question_id": "q_0530", "entities": ["inter miami's", "lionel messi's", "miami", "mls", "sporting news"]}
+{"question_id": "q_0532", "entities": ["fox news - health", "the independent - life and style"]}
+{"question_id": "q_0533", "entities": ["fox news - entertainment", "oliver mccall", "robin williams", "talksport"]}
+{"question_id": "q_0534", "entities": ["kiyoshi kurosawa's", "leipzig", "paul mitchell", "polygon", "pulse", "ralf rangnick's", "talksport"]}
+{"question_id": "q_0547", "entities": ["caroline ellison's", "ftx", "gary wang", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_0550", "entities": ["astros", "major league baseball", "the 'essentially sports", "the houston astros", "the new york times"]}
+{"question_id": "q_0552", "entities": ["australia", "india", "the 'zee business", "world cup"]}
+{"question_id": "q_0563", "entities": ["caroline ellison", "ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0564", "entities": ["google", "techcrunch"]}
+{"question_id": "q_0565", "entities": ["bayern", "european", "sporting news"]}
+{"question_id": "q_0567", "entities": ["epic", "google", "techcrunch", "the verge"]}
+{"question_id": "q_0568", "entities": ["israel", "philippines", "the 'business world"]}
+{"question_id": "q_0571", "entities": ["ai", "gemini", "gpt-4", "techcrunch"]}
+{"question_id": "q_0572", "entities": ["fox news - health", "the independent - life and style", "time"]}
+{"question_id": "q_0575", "entities": ["guardian", "sporting news", "the washington commanders"]}
+{"question_id": "q_0579", "entities": ["fortune", "ftx", "techcrunch"]}
+{"question_id": "q_0580", "entities": ["techcrunch"]}
+{"question_id": "q_0584", "entities": ["alameda research", "fortune and techcrunch"]}
+{"question_id": "q_0585", "entities": ["cnbc", "kindle", "polygon", "usb", "wired", "world business news"]}
+{"question_id": "q_0596", "entities": ["jada and will smith's", "jada pinkett smith", "the independent - life and style", "will smith"]}
+{"question_id": "q_0600", "entities": ["guardian", "lecanemab", "leqembi", "the 'business line"]}
+{"question_id": "q_0603", "entities": ["ai", "gpt-3", "openai", "techcrunch"]}
+{"question_id": "q_0605", "entities": ["guardian", "miami dolphins", "terry mclaurin's", "the washington commanders", "tyreek hill"]}
+{"question_id": "q_0608", "entities": ["indian", "insidesport", "polygon", "the"]}
+{"question_id": "q_0615", "entities": ["nba rookie", "sporting news"]}
+{"question_id": "q_0616", "entities": ["ftx", "techcrunch"]}
+{"question_id": "q_0619", "entities": ["fortune and techcrunch", "sam bankman-fried"]}
+{"question_id": "q_0627", "entities": ["meta", "techcrunch", "the children’s online privacy protection act"]}
+{"question_id": "q_0628", "entities": ["danielle hunter's", "sporting news", "the minnesota vikings", "vikings"]}
+{"question_id": "q_0629", "entities": ["argentina", "springboks", "the all blacks"]}
+{"question_id": "q_0630", "entities": ["meta", "techcrunch", "the european commission's"]}
+{"question_id": "q_0643", "entities": ["itc", "macs", "techcrunch"]}
+{"question_id": "q_0648", "entities": ["ai", "anthropic", "fortune", "openai", "techcrunch", "the silicon valley"]}
+{"question_id": "q_0655", "entities": ["hamas", "israel", "the sydney morning herald", "west texas intermediate"]}
+{"question_id": "q_0657", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_0658", "entities": ["ai office", "cjeu", "meta", "music business worldwide", "techcrunch"]}
+{"question_id": "q_0663", "entities": ["android", "techcrunch"]}
+{"question_id": "q_0670", "entities": ["techcrunch"]}
+{"question_id": "q_0671", "entities": ["gemini", "openai", "techcrunch"]}
+{"question_id": "q_0673", "entities": ["owen teale's", "saturday night live", "tate mcrae's", "the sydney morning herald"]}
+{"question_id": "q_0674", "entities": ["taylor swift", "travis kelce"]}
+{"question_id": "q_0675", "entities": ["britney spears", "jada pinkett smith's", "justin timberlake's", "the independent - life and style", "will smith"]}
+{"question_id": "q_0678", "entities": ["citigroup", "dimon", "discogs", "ebay", "fortune", "moynihan", "scharff"]}
+{"question_id": "q_0679", "entities": ["techcrunch"]}
+{"question_id": "q_0682", "entities": ["sporting news", "the chicago bears", "the minnesota vikings", "vikings"]}
+{"question_id": "q_0684", "entities": ["engadget", "polygon", "valve"]}
+{"question_id": "q_0695", "entities": ["erling haaland", "manchester united's", "scott mctominay", "talksport", "the 'sporting news"]}
+{"question_id": "q_0697", "entities": ["google", "techcrunch"]}
+{"question_id": "q_0698", "entities": ["epic games", "techcrunch"]}
+{"question_id": "q_0699", "entities": ["lsu", "oregon", "sporting news", "the college football playoff"]}
+{"question_id": "q_0701", "entities": ["nba", "nba rookie", "sporting news", "sportsbooks", "wembanyama"]}
+{"question_id": "q_0702", "entities": ["nfl", "sporting news"]}
+{"question_id": "q_0703", "entities": ["android", "techcrunch"]}
+{"question_id": "q_0709", "entities": ["meta", "techcrunch", "the european commission's"]}
+{"question_id": "q_0712", "entities": ["google", "techcrunch", "the verge implies", "youtube"]}
+{"question_id": "q_0723", "entities": ["the sydney swans"]}
+{"question_id": "q_0724", "entities": ["insidesport", "ipl", "the los angeles dodgers", "the new york times"]}
+{"question_id": "q_0725", "entities": ["guardian", "shai hope's", "t20"]}
+{"question_id": "q_0727", "entities": ["discord", "engadget", "the sydney morning herald"]}
+{"question_id": "q_0730", "entities": ["the 'sporting news"]}
+{"question_id": "q_0735", "entities": ["cole pennington", "drew lock", "geno smith", "seahawks", "smith", "sporting news", "the marshall thundering herd"]}
+{"question_id": "q_0743", "entities": ["derrick henry", "nathan murphy", "the 'sporting news", "the sydney morning herald"]}
+{"question_id": "q_0753", "entities": ["techcrunch"]}
+{"question_id": "q_0754", "entities": ["aboriginal", "age", "guardian"]}
+{"question_id": "q_0757", "entities": ["gemini", "google", "gpt-4", "openai", "techcrunch"]}
+{"question_id": "q_0762", "entities": ["cnbc", "polygon", "usb", "world business news"]}
+{"question_id": "q_0772", "entities": ["engadget", "sony", "wf-1000xm5"]}
+{"question_id": "q_0775", "entities": ["bayern munich", "eintracht frankfurt's", "guardian", "joelinton", "newcastle"]}
+{"question_id": "q_0777", "entities": ["the 'business line", "the verge", "vc"]}
+{"question_id": "q_0780", "entities": ["techcrunch"]}
+{"question_id": "q_0784", "entities": ["luciano acosta", "marcus lee", "sporting news", "writers blog"]}
+{"question_id": "q_0786", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_0788", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_0789", "entities": ["black friday", "delta", "delta skymiles® gold business american express card", "fortune", "the echelon connect sport"]}
+{"question_id": "q_0792", "entities": ["joe burrow's", "joe mixon's", "the 'sporting news", "the cincinnati bengals", "the dallas cowboys"]}
+{"question_id": "q_0795", "entities": ["diana", "prince william's", "the crown", "the independent - life and style"]}
+{"question_id": "q_0802", "entities": ["bayern", "european", "insidesport", "manchester united's", "sporting news"]}
+{"question_id": "q_0809", "entities": ["chuba hubbard", "dallas", "miles sanders", "sporting news"]}
+{"question_id": "q_0813", "entities": ["cleveland", "seeking alpha", "the age"]}
+{"question_id": "q_0819", "entities": ["fortune of building a crypto exchange's", "techcrunch"]}
+{"question_id": "q_0820", "entities": ["fortune", "techcrunch", "warren buffet"]}
+{"question_id": "q_0824", "entities": ["ai", "techcrunch"]}
+{"question_id": "q_0833", "entities": ["dak prescott", "sporting news", "t.j. hockenson"]}
+{"question_id": "q_0835", "entities": ["ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0837", "entities": ["beyoncé", "fortune", "renaissance", "taylor swift's", "taylor swift: the eras tour"]}
+{"question_id": "q_0849", "entities": ["andy robertson's", "kenneth walker iii", "liverpool", "talksport"]}
+{"question_id": "q_0856", "entities": ["alameda research", "alameda research's", "fortune claim that", "ftx"]}
+{"question_id": "q_0857", "entities": ["guardian", "sporting news", "tyreek hill"]}
+{"question_id": "q_0863", "entities": ["sporting news", "the new york times", "tyreek hill's"]}
+{"question_id": "q_0868", "entities": ["nba", "sporting news"]}
+{"question_id": "q_0872", "entities": ["caesars sportsbook's", "nfl", "sporting news", "vermont"]}
+{"question_id": "q_0877", "entities": ["sporting news", "the marshall thundering herd", "the seattle seahawks"]}
+{"question_id": "q_0879", "entities": ["techcrunch"]}
+{"question_id": "q_0881", "entities": ["sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0885", "entities": ["ftx", "techcrunch"]}
+{"question_id": "q_0886", "entities": ["fortune", "ftx", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_0889", "entities": ["techcrunch"]}
+{"question_id": "q_0894", "entities": ["fortune", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0896", "entities": ["catherine tan", "fortune discussing ruby franke's"]}
+{"question_id": "q_0898", "entities": ["gemini", "google", "gpt-4", "openai", "techcrunch"]}
+{"question_id": "q_0903", "entities": ["hp", "polygon", "the verge before"]}
+{"question_id": "q_0905", "entities": ["business today", "india", "sbf", "techcrunch", "the state of israel"]}
+{"question_id": "q_0906", "entities": ["nfl", "sportskeeda"]}
+{"question_id": "q_0907", "entities": ["nfl", "sporting news"]}
+{"question_id": "q_0910", "entities": ["fortune", "jane street", "techcrunch", "warren buffet"]}
+{"question_id": "q_0911", "entities": ["hamas", "hamed al-khachari's", "israel"]}
+{"question_id": "q_0913", "entities": ["techcrunch"]}
+{"question_id": "q_0915", "entities": ["cowboys", "sporting news", "the san francisco 49ers"]}
+{"question_id": "q_0920", "entities": ["fortune", "ftx", "techcrunch"]}
+{"question_id": "q_0922", "entities": ["android", "gemini", "google", "techcrunch"]}
+{"question_id": "q_0928", "entities": ["fortune report on the same day", "openai", "sam altman's", "silicon valley", "techcrunch"]}
+{"question_id": "q_0929", "entities": ["techcrunch", "verge"]}
+{"question_id": "q_0934", "entities": ["canelo alvarez", "essentially sports", "jessica andrade"]}
+{"question_id": "q_0940", "entities": ["ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0948", "entities": ["bryce young", "denver", "javonte williams", "panthers"]}
+{"question_id": "q_0950", "entities": ["china", "chinese", "cnbc", "techcrunch", "u.s", "world business news"]}
+{"question_id": "q_0953", "entities": ["adam yedidia", "fortune, the verge", "techcrunch"]}
+{"question_id": "q_0961", "entities": ["amazon", "elon musk's", "irobot", "meta", "techcrunch", "the european commission's"]}
+{"question_id": "q_0963", "entities": ["the verge' and 'techcrunch"]}
+{"question_id": "q_0965", "entities": ["taylor swift", "the age", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_0969", "entities": ["the 'science news for students"]}
+{"question_id": "q_0970", "entities": ["google", "techcrunch"]}
+{"question_id": "q_0974", "entities": ["gemini", "techcrunch", "the age"]}
+{"question_id": "q_0983", "entities": ["alameda research", "caroline ellison", "fortune on october 4, 2023", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_0984", "entities": ["techcrunch"]}
+{"question_id": "q_0985", "entities": ["ai", "google", "techcrunch"]}
+{"question_id": "q_0986", "entities": ["essentially sports", "jeff shiffrin's", "tremblant ski resort"]}
+{"question_id": "q_0990", "entities": ["the sydney morning herald' and 'fortune"]}
+{"question_id": "q_0991", "entities": ["ai", "gpt-4", "techcrunch", "turbo api"]}
+{"question_id": "q_0992", "entities": ["brené brown's", "dare to lead", "guardian", "manchester united", "scott mctominay", "techcrunch"]}
+{"question_id": "q_0995", "entities": []}
+{"question_id": "q_0997", "entities": ["amazon", "european ai", "techcrunch", "the european commission"]}
+{"question_id": "q_0998", "entities": ["alameda", "fortune and the verge", "ftx", "jane street", "techcrunch"]}
+{"question_id": "q_1003", "entities": ["sporting news", "tyreek hill's"]}
+{"question_id": "q_1008", "entities": ["cnbc", "techcrunch", "the verge", "world business news"]}
+{"question_id": "q_1013", "entities": ["harbaugh", "jim harbaugh", "michigan", "penn state", "sporting news"]}
+{"question_id": "q_1014", "entities": ["techcrunch"]}
+{"question_id": "q_1015", "entities": ["gpt-4", "openai", "techcrunch"]}
+{"question_id": "q_1017", "entities": ["ftx", "sam bankman-fried's", "sbf", "techcrunch"]}
+{"question_id": "q_1020", "entities": ["sporting news' and 'cbssports.com"]}
+{"question_id": "q_1021", "entities": ["cnbc", "gogoro", "nike", "techcrunch", "world business news"]}
+{"question_id": "q_1042", "entities": ["alameda research", "fortune", "ftx", "techcrunch", "the verge"]}
+{"question_id": "q_1058", "entities": ["the verge' and 'techcrunch"]}
+{"question_id": "q_1060", "entities": ["the sporting news"]}
+{"question_id": "q_1073", "entities": ["techcrunch"]}
+{"question_id": "q_1078", "entities": ["guardian", "techcrunch"]}
+{"question_id": "q_1081", "entities": ["fortune", "jerome powell", "powell"]}
+{"question_id": "q_1084", "entities": ["ftx", "techcrunch"]}
+{"question_id": "q_1086", "entities": ["jim harbaugh", "jim harbaugh's", "michigan", "penn state", "sporting news"]}
+{"question_id": "q_1089", "entities": ["epic games", "google", "google search's", "techcrunch"]}
+{"question_id": "q_1090", "entities": ["engadget", "openai", "techcrunch"]}
+{"question_id": "q_1091", "entities": ["josh dobbs", "kirk cousins", "sporting news", "the minnesota vikings"]}
+{"question_id": "q_1099", "entities": ["cnbc", "kindle", "world business news"]}
+{"question_id": "q_1102", "entities": ["giannis", "jokic", "nba mvp", "sporting news"]}
+{"question_id": "q_1103", "entities": ["owen teale's", "saturday night live", "tate mcrae's", "the sydney morning herald"]}
+{"question_id": "q_1104", "entities": ["polygon"]}
+{"question_id": "q_1105", "entities": ["cnbc", "fortune", "techcrunch"]}
+{"question_id": "q_1106", "entities": ["ai", "gpt-4", "techcrunch", "youtube"]}
+{"question_id": "q_1109", "entities": ["travis kelce's", "yardbarker"]}
+{"question_id": "q_1111", "entities": ["fox news - lifestyle", "taylor swift", "the independent - life and style", "tiktok"]}
+{"question_id": "q_1113", "entities": ["fortune, and", "jane street", "techcrunch"]}
+{"question_id": "q_1122", "entities": ["meta", "palestinian", "techcrunch"]}
+{"question_id": "q_1128", "entities": ["fortune", "techcrunch"]}
+{"question_id": "q_1134", "entities": ["instagram", "techcrunch", "tiktok"]}
+{"question_id": "q_1137", "entities": ["ai", "fortune and techcrunch", "openai", "silicon valley"]}
+{"question_id": "q_1138", "entities": ["the age' and 'techcrunch"]}
+{"question_id": "q_1139", "entities": ["fortune", "techcrunch"]}
+{"question_id": "q_1143", "entities": ["gemini ultra", "google", "techcrunch"]}
+{"question_id": "q_1149", "entities": ["arrowhead stadium", "the age", "the independent - life and style"]}
+{"question_id": "q_1156", "entities": ["european ai", "techcrunch", "ylva johansson's"]}
+{"question_id": "q_1158", "entities": ["fortune' and 'the sydney morning herald"]}
+{"question_id": "q_1167", "entities": ["dave clark's", "flexport", "ryan petersen's", "techcrunch"]}
+{"question_id": "q_1168", "entities": ["chinese", "japan", "techcrunch", "the financial times"]}
+{"question_id": "q_1169", "entities": ["brandon pfaadt", "guardian", "sporting news"]}
+{"question_id": "q_1177", "entities": ["meta", "palestinian", "techcrunch"]}
+{"question_id": "q_1180", "entities": ["chelsea", "manchester united", "miami", "the 'sporting news"]}
+{"question_id": "q_1189", "entities": ["fortune on october 6, 2023", "the federal reserve's", "the sydney morning herald"]}
+{"question_id": "q_1191", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_1197", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_1203", "entities": ["alameda research", "alameda research's", "ftx", "techcrunch"]}
+{"question_id": "q_1205", "entities": ["google", "techcrunch"]}
+{"question_id": "q_1207", "entities": ["techcrunch"]}
+{"question_id": "q_1208", "entities": ["fox news - lifestyle", "the 'live science: the most interesting articles"]}
+{"question_id": "q_1211", "entities": ["betrivers", "sporting news"]}
+{"question_id": "q_1215", "entities": ["johnny cardoso's", "the 'sporting news", "tyler adams", "usmnt"]}
+{"question_id": "q_1216", "entities": ["chad ryland", "jayden fielding", "sporting news"]}
+{"question_id": "q_1218", "entities": ["engadget", "polygon"]}
+{"question_id": "q_1227", "entities": ["kansas city", "the independent - life and style", "time", "travis kelce"]}
+{"question_id": "q_1230", "entities": ["fanduel 'prop stars' picks", "monday night football", "nfl", "sporting news"]}
+{"question_id": "q_1231", "entities": ["jarrod bowen", "manchester united's", "mohammed kudus", "the new orleans saints"]}
+{"question_id": "q_1237", "entities": ["caroline ellison", "sam bankman-fried", "sam bankman-fried's", "sbf", "techcrunch"]}
+{"question_id": "q_1249", "entities": ["michigan", "ohio state and rutgers", "purdue", "the 'sporting news", "the new york times"]}
+{"question_id": "q_1251", "entities": ["caroline ellison's", "fortune on october 4, 2023", "mark cohen's"]}
+{"question_id": "q_1260", "entities": ["bayern", "european", "insidesport", "manchester united's", "premier league", "sporting news"]}
+{"question_id": "q_1262", "entities": ["cowboys", "dallas", "fc cincinnati", "nfl", "sporting news", "the new york red bulls", "the seattle seahawks"]}
+{"question_id": "q_1271", "entities": ["european union", "gdpr", "israel", "palestinian", "techcrunch", "the children’s online privacy protection act"]}
+{"question_id": "q_1274", "entities": ["guardian", "lauren james", "sporting news", "thursday night football"]}
+{"question_id": "q_1275", "entities": ["techcrunch", "the supreme court", "twitter"]}
+{"question_id": "q_1282", "entities": ["fortune and techcrunch"]}
+{"question_id": "q_1288", "entities": ["apple", "best buy", "m1", "m2", "m3", "macs"]}
+{"question_id": "q_1294", "entities": ["fortune", "house", "patrick mchenry"]}
+{"question_id": "q_1295", "entities": ["sporting news", "the nba rookie"]}
+{"question_id": "q_1299", "entities": ["borussia dortmund", "bundesliga", "guardian", "manchester city", "talksport", "the new york times"]}
+{"question_id": "q_1303", "entities": ["ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1313", "entities": ["ai", "fortune, the age", "techcrunch", "the silicon valley"]}
+{"question_id": "q_1324", "entities": ["google", "techcrunch"]}
+{"question_id": "q_1326", "entities": ["alameda", "caroline ellison", "ftx", "jane street"]}
+{"question_id": "q_1329", "entities": ["android", "techcrunch"]}
+{"question_id": "q_1331", "entities": ["sporting news"]}
+{"question_id": "q_1338", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_1339", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_1342", "entities": ["australia", "india", "odi world cup", "the 'zee business", "the 2015 world cup", "world cup"]}
+{"question_id": "q_1343", "entities": ["android", "techcrunch", "verge"]}
+{"question_id": "q_1355", "entities": ["guardian", "terry mclaurin's", "the washington commanders", "tyreek hill"]}
+{"question_id": "q_1360", "entities": ["polygon", "sorcerer"]}
+{"question_id": "q_1362", "entities": ["usb"]}
+{"question_id": "q_1363", "entities": ["bbc news - technology", "polygon", "sophie"]}
+{"question_id": "q_1369", "entities": ["fox news - entertainment", "oliver mccall", "robin williams", "talksport"]}
+{"question_id": "q_1373", "entities": ["ai", "fortune and techcrunch", "silicon valley"]}
+{"question_id": "q_1375", "entities": ["argentina", "springboks", "the all blacks"]}
+{"question_id": "q_1377", "entities": ["gaza", "international", "israel", "techcrunch"]}
+{"question_id": "q_1383", "entities": ["binance", "fortune and techcrunch", "ftx"]}
+{"question_id": "q_1385", "entities": ["business today", "fortune on the humanitarian conditions", "gaza", "israel"]}
+{"question_id": "q_1387", "entities": ["engadget", "techcrunch"]}
+{"question_id": "q_1394", "entities": ["gpt-4", "gpt-4 turbo api", "techcrunch", "the age"]}
+{"question_id": "q_1400", "entities": ["major league baseball", "the new york times"]}
+{"question_id": "q_1403", "entities": ["sporting news", "tyreek hill's"]}
+{"question_id": "q_1404", "entities": ["caroline ellison", "fortune", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_1409", "entities": ["guardian", "shohei ohtani's", "the 'sporting news"]}
+{"question_id": "q_1412", "entities": ["engadget"]}
+{"question_id": "q_1413", "entities": ["engadget", "polygon", "valve"]}
+{"question_id": "q_1414", "entities": ["aston villa", "cincinnati", "fulham", "shield", "the 'sporting news"]}
+{"question_id": "q_1417", "entities": ["the verge and techcrunch"]}
+{"question_id": "q_1419", "entities": ["the age', 'cbssports.com", "the independent - life and style"]}
+{"question_id": "q_1420", "entities": ["alvarez", "argentina", "garnacho", "inter miami's", "lionel messi", "messi", "the 'sporting news"]}
+{"question_id": "q_1423", "entities": ["egypt", "fortune", "israel"]}
+{"question_id": "q_1426", "entities": ["amazon", "essentially sports", "nascar", "polygon"]}
+{"question_id": "q_1428", "entities": ["cnbc", "ftx", "techcrunch"]}
+{"question_id": "q_1430", "entities": ["nfl", "sporting news", "the dallas cowboys", "the detroit lions", "the green bay packers", "the seattle seahawks"]}
+{"question_id": "q_1431", "entities": ["ai", "techcrunch"]}
+{"question_id": "q_1434", "entities": ["gpt-4 turbo", "gpt-4 turbo api", "openai", "techcrunch"]}
+{"question_id": "q_1436", "entities": ["techcrunch"]}
+{"question_id": "q_1440", "entities": ["josh dobbs", "kirk cousins", "monday night football", "nfl", "sporting news' and 'cbssports.com"]}
+{"question_id": "q_1445", "entities": ["engadget", "polygon"]}
+{"question_id": "q_1447", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1451", "entities": ["cnbc", "ftx", "techcrunch", "warren buffet"]}
+{"question_id": "q_1452", "entities": ["joshua dobbs", "monday night football", "nfl", "the chicago bears", "yardbarker after sporting news"]}
+{"question_id": "q_1453", "entities": ["amazon", "apple", "google", "techcrunch"]}
+{"question_id": "q_1456", "entities": ["fortune, cnbc", "paradigm", "techcrunch"]}
+{"question_id": "q_1459", "entities": ["geno smith", "josh dobbs", "matthew stafford", "tyler higbee"]}
+{"question_id": "q_1460", "entities": ["cnbc", "techcrunch", "wired"]}
+{"question_id": "q_1461", "entities": ["ftx", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_1465", "entities": ["asia pacific", "cnbc", "latin america", "nike", "the sydney morning herald", "world business news"]}
+{"question_id": "q_1468", "entities": ["engadget", "techcrunch"]}
+{"question_id": "q_1470", "entities": ["cooper kupp", "derrick henry", "sporting news"]}
+{"question_id": "q_1473", "entities": ["cameron carter-vickers", "celtic", "daniel garnero's", "paraguay", "sporting news"]}
+{"question_id": "q_1483", "entities": ["guardian", "the 'everton"]}
+{"question_id": "q_1492", "entities": ["andy murray's", "liam paro's", "sporting news"]}
+{"question_id": "q_1494", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1499", "entities": ["fortune", "techcrunch", "the verge"]}
+{"question_id": "q_1501", "entities": ["mlb", "sporting news"]}
+{"question_id": "q_1504", "entities": ["cooper kupp", "derrick henry", "sporting news"]}
+{"question_id": "q_1505", "entities": ["fortune and techcrunch"]}
+{"question_id": "q_1510", "entities": ["bella scalera", "daam1", "fox news - lifestyle", "luca scalera", "the cancer couch foundation"]}
+{"question_id": "q_1515", "entities": ["ai", "gpt-4 turbo api", "openai", "techcrunch"]}
+{"question_id": "q_1519", "entities": ["arena", "group psagot for", "israel"]}
+{"question_id": "q_1520", "entities": ["apple", "google", "google search", "techcrunch", "the verge/techcrunch"]}
+{"question_id": "q_1522", "entities": ["alameda", "fortune and techcrunch", "ftx", "jane street"]}
+{"question_id": "q_1529", "entities": ["ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1539", "entities": ["canelo alvarez's", "floyd mayweather's", "sam bankman-fried's", "techcrunch", "the 'essentially sports"]}
+{"question_id": "q_1543", "entities": ["sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1544", "entities": ["adam yedidia", "fortune, the verge", "techcrunch"]}
+{"question_id": "q_1550", "entities": ["techcrunch"]}
+{"question_id": "q_1551", "entities": ["bonus bet", "sporting news", "the pga tour", "vermont"]}
+{"question_id": "q_1554", "entities": ["jaguars", "nfl", "saints", "sporting news"]}
+{"question_id": "q_1563", "entities": ["dodgers", "mlb", "ohtani", "shohei ohtani's", "sporting news", "the new york times"]}
+{"question_id": "q_1564", "entities": ["richelle cranston's", "the age on richelle cranston's"]}
+{"question_id": "q_1567", "entities": ["argentina", "christchurch", "ireland", "south africa", "sydney", "the independent - sports", "the roar | sports writers blog"]}
+{"question_id": "q_1573", "entities": ["essentially sports", "joker", "marvel", "mary jane's", "polygon", "zazie beetz"]}
+{"question_id": "q_1576", "entities": ["ftx", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_1594", "entities": ["eddy cue", "techcrunch"]}
+{"question_id": "q_1595", "entities": ["caroline ellison", "ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1596", "entities": ["google", "techcrunch"]}
+{"question_id": "q_1597", "entities": ["ai", "epic games", "gemini", "gpt-4", "techcrunch"]}
+{"question_id": "q_1598", "entities": ["ai", "fortune and techcrunch", "openai"]}
+{"question_id": "q_1602", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1603", "entities": ["caroline ellison", "fortune, the verge, cnbc", "paradigm", "techcrunch", "world business news"]}
+{"question_id": "q_1606", "entities": ["taylor swift", "taylor swift's", "the chiefs te", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_1609", "entities": ["arnold schwarzenegger", "fox news - entertainment", "reese", "roblox", "the independent - life and style"]}
+{"question_id": "q_1612", "entities": ["bayern", "chelsea", "european", "manchester united", "manchester united's", "sporting news", "talksport", "todd boehly"]}
+{"question_id": "q_1614", "entities": ["techcrunch"]}
+{"question_id": "q_1616", "entities": ["the 'business line", "the federal reserve", "the sydney morning herald"]}
+{"question_id": "q_1620", "entities": ["techcrunch"]}
+{"question_id": "q_1624", "entities": ["alameda research", "fortune' and 'techcrunch", "ftx", "sam bankman-fried's"]}
+{"question_id": "q_1627", "entities": ["adam yedidia", "techcrunch", "warren buffet"]}
+{"question_id": "q_1630", "entities": ["nba", "sporting news"]}
+{"question_id": "q_1634", "entities": ["ai", "fortune and techcrunch"]}
+{"question_id": "q_1636", "entities": ["connor bedard", "dean evason", "nhl", "the 'yardbarker", "the new york times"]}
+{"question_id": "q_1637", "entities": ["astros", "major league baseball", "the 'essentially sports", "the houston astros", "the new york times"]}
+{"question_id": "q_1643", "entities": ["ftx", "jane street", "techcrunch"]}
+{"question_id": "q_1644", "entities": ["ai", "android", "gemini", "techcrunch"]}
+{"question_id": "q_1651", "entities": ["adam yedidia", "alameda research", "fortune", "ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1653", "entities": ["alameda research", "binance", "fortune, the verge", "ftx", "techcrunch"]}
+{"question_id": "q_1669", "entities": ["polygon", "sorcerer"]}
+{"question_id": "q_1675", "entities": ["sporting news"]}
+{"question_id": "q_1677", "entities": ["colby mckercher's", "sporting news", "the national championships"]}
+{"question_id": "q_1678", "entities": ["google", "techcrunch"]}
+{"question_id": "q_1686", "entities": ["google", "techcrunch"]}
+{"question_id": "q_1688", "entities": ["techcrunch"]}
+{"question_id": "q_1692", "entities": ["altman", "fortune article", "sam altman", "sam altman's", "techcrunch"]}
+{"question_id": "q_1697", "entities": ["caesars sportsbook's", "sporting news", "vermont"]}
+{"question_id": "q_1698", "entities": ["the all blacks"]}
+{"question_id": "q_1699", "entities": ["techcrunch"]}
+{"question_id": "q_1703", "entities": ["cm punk", "cm punk's", "craig morgan", "essentially sports", "fox news - entertainment", "lainey wilson's", "wwe"]}
+{"question_id": "q_1704", "entities": ["the 'iot business news"]}
+{"question_id": "q_1713", "entities": ["afc", "nfc", "seattle seahawks", "sporting news", "the 'los angeles rams", "the 'sporting news"]}
+{"question_id": "q_1715", "entities": ["argentina", "springboks", "the all blacks"]}
+{"question_id": "q_1719", "entities": ["gemini", "openai", "techcrunch"]}
+{"question_id": "q_1720", "entities": ["caroline ellison", "techcrunch"]}
+{"question_id": "q_1721", "entities": ["kadarius toney", "kenneth walker iii's", "noah brown", "sporting news", "tee higgins", "treylon burks"]}
+{"question_id": "q_1725", "entities": ["engadget", "google", "macs", "techcrunch"]}
+{"question_id": "q_1726", "entities": ["sam bankman-fried", "sam bankman-fried's", "techcrunch", "trump"]}
+{"question_id": "q_1727", "entities": ["activitypub", "flipboard", "techcrunch"]}
+{"question_id": "q_1728", "entities": ["cnbc", "techcrunch"]}
+{"question_id": "q_1733", "entities": ["seeking alpha", "techcrunch"]}
+{"question_id": "q_1739", "entities": ["govee", "the independent - life and style", "the verge"]}
+{"question_id": "q_1741", "entities": ["michigan", "sporting news", "the 'wolverines", "the new york times"]}
+{"question_id": "q_1742", "entities": ["techcrunch"]}
+{"question_id": "q_1750", "entities": ["alameda research", "alameda research's", "fortune", "ftx"]}
+{"question_id": "q_1751", "entities": ["fox news - lifestyle", "the 'live science: the most interesting articles"]}
+{"question_id": "q_1754", "entities": ["josh jacobs", "raiders", "sporting news", "travis kelce"]}
+{"question_id": "q_1759", "entities": ["argentina", "springboks", "the all blacks", "the roar | sports writers blog"]}
+{"question_id": "q_1761", "entities": ["cnbc", "techcrunch"]}
+{"question_id": "q_1774", "entities": ["a.j. dillon", "anthony hankerson", "sporting news"]}
+{"question_id": "q_1779", "entities": ["google", "techcrunch"]}
+{"question_id": "q_1781", "entities": ["alexa", "amazon", "techcrunch"]}
+{"question_id": "q_1784", "entities": ["kenneth walker iii", "kenneth walker iii's", "sporting news"]}
+{"question_id": "q_1788", "entities": ["baldur", "baldur’s gate 3", "players of", "polygon", "warlocks"]}
+{"question_id": "q_1794", "entities": ["fortune, and the verge", "techcrunch"]}
+{"question_id": "q_1806", "entities": ["guardian", "the 'everton"]}
+{"question_id": "q_1810", "entities": ["age", "the sydney morning herald", "treasury"]}
+{"question_id": "q_1811", "entities": ["alameda research", "cnbc", "ftx", "sam bankman-fried's", "world business news"]}
+{"question_id": "q_1814", "entities": ["techcrunch"]}
+{"question_id": "q_1816", "entities": ["fortune", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1821", "entities": ["ai", "fortune and techcrunch", "openai"]}
+{"question_id": "q_1822", "entities": ["dalton kincaid's", "sporting news", "t.j. hockenson's"]}
+{"question_id": "q_1823", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_1825", "entities": ["super bowl", "travis kelce's"]}
+{"question_id": "q_1831", "entities": ["black friday", "the verge"]}
+{"question_id": "q_1835", "entities": ["barbarian", "sorcerer"]}
+{"question_id": "q_1838", "entities": ["guardian", "lecanemab", "leqembi", "the 'business line", "the 'the guardian"]}
+{"question_id": "q_1840", "entities": ["cowboys", "sporting news"]}
+{"question_id": "q_1845", "entities": ["apple", "epic games", "megan grey", "techcrunch"]}
+{"question_id": "q_1850", "entities": ["aaron", "essentially sports", "guardian", "new york yankees"]}
+{"question_id": "q_1853", "entities": ["automakers", "techcrunch"]}
+{"question_id": "q_1854", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_1855", "entities": ["arrowhead stadium", "the independent - life and style"]}
+{"question_id": "q_1858", "entities": ["ghana", "sydney", "tasmania", "the 'sporting news", "u.s"]}
+{"question_id": "q_1861", "entities": ["techcrunch"]}
+{"question_id": "q_1867", "entities": ["alameda research", "fortune", "ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1868", "entities": ["alameda research", "cnbc", "fortune suggest", "ftx", "sam bankman-fried", "world business news"]}
+{"question_id": "q_1869", "entities": ["sporting news", "the nba rookie"]}
+{"question_id": "q_1871", "entities": ["reliance industries", "the 'business line"]}
+{"question_id": "q_1877", "entities": ["jim harbaugh", "michigan", "sporting news", "the tampa bay buccaneers"]}
+{"question_id": "q_1882", "entities": ["starbucks", "thanksgiving", "the independent - life and style"]}
+{"question_id": "q_1893", "entities": ["binance", "cnbc", "ftx", "techcrunch", "world business news"]}
+{"question_id": "q_1902", "entities": ["apple", "deft", "google", "techcrunch"]}
+{"question_id": "q_1909", "entities": ["nba", "nba rookie", "sporting news", "sportsbooks", "wembanyama"]}
+{"question_id": "q_1911", "entities": ["techcrunch"]}
+{"question_id": "q_1912", "entities": ["aaron", "jerry dipoto", "justin verlander", "sporting news", "trea turner", "xander bogaerts"]}
+{"question_id": "q_1920", "entities": ["afrofuture"]}
+{"question_id": "q_1929", "entities": ["fortune, the verge", "ftx", "techcrunch"]}
+{"question_id": "q_1932", "entities": ["fortune", "techcrunch", "the silicon valley"]}
+{"question_id": "q_1936", "entities": ["champions league", "everton", "guardian", "newcastle", "the independent - sports", "the premier league"]}
+{"question_id": "q_1941", "entities": ["android", "apple", "epic games", "techcrunch"]}
+{"question_id": "q_1942", "entities": ["apple", "engadget", "iphones", "techcrunch"]}
+{"question_id": "q_1953", "entities": ["kiyoshi kurosawa's", "leipzig", "paul mitchell", "polygon", "ralf rangnick's", "talksport"]}
+{"question_id": "q_1963", "entities": ["ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1966", "entities": ["sporting news", "vermont"]}
+{"question_id": "q_1973", "entities": ["caesars sportsbook's", "sporting news", "vermont"]}
+{"question_id": "q_1977", "entities": ["ai", "fortune' and 'techcrunch"]}
+{"question_id": "q_1980", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_1985", "entities": ["ai", "google", "search", "techcrunch", "the age on"]}
+{"question_id": "q_1986", "entities": ["ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_1990", "entities": ["essentially sports", "michael lewis", "ross chastain's", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_1997", "entities": ["ai office", "amazon", "cjeu", "elon musk's", "music business worldwide", "techcrunch"]}
+{"question_id": "q_2001", "entities": ["super bowl", "travis kelce's", "yardbarker"]}
+{"question_id": "q_2010", "entities": ["europe", "meta", "techcrunch", "tumblr"]}
+{"question_id": "q_2012", "entities": ["business today", "fortune", "gaza", "india", "israel"]}
+{"question_id": "q_2015", "entities": ["fox news - lifestyle", "sherri geerts", "the independent - life and style"]}
+{"question_id": "q_2022", "entities": ["pms", "portfolio management services", "the 'business line", "the 'music business worldwide"]}
+{"question_id": "q_2028", "entities": ["ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2031", "entities": ["pms", "portfolio management services", "the 'business line", "the 'music business worldwide"]}
+{"question_id": "q_2033", "entities": ["nba rookie", "sporting news", "sportsbooks"]}
+{"question_id": "q_2036", "entities": ["ghana", "sydney", "tasmania", "the 'sporting news", "u.s"]}
+{"question_id": "q_2040", "entities": ["techcrunch", "the verge, fortune"]}
+{"question_id": "q_2043", "entities": ["ai", "music business worldwide", "techcrunch", "the u.k. judicial office", "youtube"]}
+{"question_id": "q_2044", "entities": ["eddie jones", "sydney kings"]}
+{"question_id": "q_2048", "entities": ["ai", "fortune", "silicon valley", "techcrunch"]}
+{"question_id": "q_2049", "entities": ["ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2053", "entities": ["ai", "google", "techcrunch"]}
+{"question_id": "q_2054", "entities": ["ai", "altman", "fortune", "sam altman's", "techcrunch"]}
+{"question_id": "q_2061", "entities": ["andy murray's", "liam paro's", "sporting news"]}
+{"question_id": "q_2062", "entities": ["dillon danis", "essentially sports", "john", "sporting news", "the best\" mugabi"]}
+{"question_id": "q_2064", "entities": ["techcrunch"]}
+{"question_id": "q_2065", "entities": ["meta", "techcrunch"]}
+{"question_id": "q_2072", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2078", "entities": ["fortune", "techcrunch"]}
+{"question_id": "q_2080", "entities": ["ai", "android", "techcrunch"]}
+{"question_id": "q_2081", "entities": ["apple", "techcrunch"]}
+{"question_id": "q_2083", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2087", "entities": ["ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2088", "entities": ["bbc news - entertainment & arts", "nfl", "the independent - life and style", "time", "travis kelce"]}
+{"question_id": "q_2095", "entities": ["buenos aires", "raiders", "super bowl", "taylor swift's", "the age,' 'the independent - life and style"]}
+{"question_id": "q_2101", "entities": ["taylor swift", "the age", "the independent - life and style"]}
+{"question_id": "q_2104", "entities": ["fortune", "sam bankman-fried", "techcrunch"]}
+{"question_id": "q_2105", "entities": ["techcrunch"]}
+{"question_id": "q_2106", "entities": ["techcrunch", "the verge"]}
+{"question_id": "q_2107", "entities": ["denny hamlin", "essentially sports", "nascar", "nfl"]}
+{"question_id": "q_2109", "entities": ["techcrunch", "the crown", "the independent - life and style"]}
+{"question_id": "q_2116", "entities": ["fortune", "ftt", "techcrunch"]}
+{"question_id": "q_2119", "entities": ["aston villa's", "az alkmaar", "guardian", "national football team by england", "ollie watkins", "tessa wullaert", "the belgium women's", "the europa conference league", "uefa women's"]}
+{"question_id": "q_2120", "entities": ["taylor swift's", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_2123", "entities": ["the google nest thermostat"]}
+{"question_id": "q_2125", "entities": ["engadget", "polygon"]}
+{"question_id": "q_2126", "entities": ["nba", "ncaaf", "prop bets", "sporting news"]}
+{"question_id": "q_2128", "entities": ["business world", "ferdinand marcos", "philippines"]}
+{"question_id": "q_2129", "entities": ["google", "techcrunch"]}
+{"question_id": "q_2138", "entities": ["fortune", "techcrunch"]}
+{"question_id": "q_2147", "entities": ["argentina", "inter miami", "mls", "sporting news", "world cup"]}
+{"question_id": "q_2148", "entities": ["google", "google search", "techcrunch", "the verge on apple's"]}
+{"question_id": "q_2149", "entities": ["techcrunch"]}
+{"question_id": "q_2152", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_2155", "entities": ["polygon", "spider-man 2", "spider-man: across the spider-verse", "spider-men"]}
+{"question_id": "q_2158", "entities": ["alejandro mata", "jayden fielding", "sporting news"]}
+{"question_id": "q_2160", "entities": ["techcrunch", "the verge"]}
+{"question_id": "q_2172", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_2183", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_2188", "entities": ["raiders", "taylor swift", "the independent - life and style", "travis kelce's"]}
+{"question_id": "q_2195", "entities": ["techcrunch"]}
+{"question_id": "q_2196", "entities": ["caroline ellison", "fortune, cnbc", "techcrunch"]}
+{"question_id": "q_2205", "entities": ["arrowhead stadium", "taylor swift", "the independent - life and style", "time’s person", "travis kelce"]}
+{"question_id": "q_2212", "entities": ["nfl", "taylor swift's", "the age' on taylor swift's", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_2215", "entities": ["fantasy", "jordan love's", "kirk cousins", "sporting news"]}
+{"question_id": "q_2224", "entities": ["techcrunch"]}
+{"question_id": "q_2229", "entities": ["ftx", "techcrunch"]}
+{"question_id": "q_2232", "entities": ["sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2237", "entities": ["christchurch", "sydney", "the roar | sports writers blog"]}
+{"question_id": "q_2239", "entities": ["ai", "fortune", "techcrunch", "the silicon valley"]}
+{"question_id": "q_2243", "entities": ["apple", "openai", "techcrunch"]}
+{"question_id": "q_2248", "entities": ["fortune", "techcrunch"]}
+{"question_id": "q_2250", "entities": ["lewis kaplan", "techcrunch"]}
+{"question_id": "q_2251", "entities": ["fortune", "ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2258", "entities": ["ai", "gemini", "techcrunch"]}
+{"question_id": "q_2262", "entities": ["guardian", "shai hope's", "t20"]}
+{"question_id": "q_2265", "entities": ["fortune", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2266", "entities": ["ai", "fortune, the age", "techcrunch"]}
+{"question_id": "q_2267", "entities": ["search", "techcrunch", "the verge, the age"]}
+{"question_id": "q_2278", "entities": ["starz", "synapse", "techcrunch"]}
+{"question_id": "q_2292", "entities": ["engadget", "macs", "scary fast", "techcrunch"]}
+{"question_id": "q_2293", "entities": ["ftx", "techcrunch", "warren buffet"]}
+{"question_id": "q_2305", "entities": ["asia pacific", "cnbc", "fortune on the", "latin america", "nike", "u.s", "world business news"]}
+{"question_id": "q_2306", "entities": ["ftx", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2308", "entities": ["apple", "epic games", "techcrunch"]}
+{"question_id": "q_2311", "entities": ["a.j. dillon's", "broncos", "chiefs", "samaje perine's", "the 'sporting news", "vikings"]}
+{"question_id": "q_2315", "entities": []}
+{"question_id": "q_2316", "entities": ["barbarian", "polygon", "season of blood"]}
+{"question_id": "q_2317", "entities": ["mlb", "nba", "sporting news", "sportsbooks"]}
+{"question_id": "q_2319", "entities": ["google", "techcrunch"]}
+{"question_id": "q_2320", "entities": ["masimo", "techcrunch"]}
+{"question_id": "q_2321", "entities": ["apple", "iphones", "techcrunch"]}
+{"question_id": "q_2322", "entities": ["nfl", "taylor swift's", "the independent - life and style", "travis kelce"]}
+{"question_id": "q_2324", "entities": ["bbc news - entertainment & arts", "taylor swift's", "the independent - life and style"]}
+{"question_id": "q_2329", "entities": ["argentina", "christchurch", "springboks", "the all blacks", "the world cup"]}
+{"question_id": "q_2330", "entities": ["taylor swift", "the independent - life and style"]}
+{"question_id": "q_2331", "entities": ["ai", "gpt-4 turbo", "hugging face", "techcrunch"]}
+{"question_id": "q_2335", "entities": ["fortune, the verge", "techcrunch"]}
+{"question_id": "q_2338", "entities": ["britney spears", "guardian", "taylor swift", "the bbc news - entertainment & arts"]}
+{"question_id": "q_2340", "entities": ["hill", "sporting news", "tyreek hill"]}
+{"question_id": "q_2347", "entities": ["openai", "sam altman's", "techcrunch"]}
+{"question_id": "q_2349", "entities": ["fortune", "techcrunch", "warren buffet"]}
+{"question_id": "q_2355", "entities": ["argentina", "conmebol world cup", "paraguay", "sporting news"]}
+{"question_id": "q_2360", "entities": ["meta", "norway", "palestinians", "techcrunch"]}
+{"question_id": "q_2367", "entities": ["sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2377", "entities": ["lourdes gurriel jr", "shohei ohtani's", "sporting news", "the 'sporting news"]}
+{"question_id": "q_2381", "entities": ["fortune, techcrunch"]}
+{"question_id": "q_2385", "entities": ["cooper kupp's", "derrick henry's", "sporting news"]}
+{"question_id": "q_2390", "entities": ["sporting news", "the new york times"]}
+{"question_id": "q_2391", "entities": ["josh dobbs", "kirk cousins", "monday night football", "nfl", "sporting news"]}
+{"question_id": "q_2392", "entities": ["fortune", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2395", "entities": ["bbc news - entertainment & arts", "fox news - lifestyle", "the independent - life and style", "tiktok", "time’s person"]}
+{"question_id": "q_2396", "entities": ["apple", "deft", "google", "techcrunch"]}
+{"question_id": "q_2399", "entities": ["techcrunch", "twitch"]}
+{"question_id": "q_2408", "entities": ["guardian", "sporting news", "the new york times", "tyreek hill"]}
+{"question_id": "q_2414", "entities": ["business today", "fortune", "gaza", "israel"]}
+{"question_id": "q_2416", "entities": ["epic games", "google", "techcrunch"]}
+{"question_id": "q_2421", "entities": ["ai", "techcrunch"]}
+{"question_id": "q_2425", "entities": ["gemini pro", "google", "openai", "techcrunch"]}
+{"question_id": "q_2426", "entities": ["frankfurt", "new england's", "rashee rice", "rashee rice's", "sporting news", "superdraft"]}
+{"question_id": "q_2428", "entities": ["baldur", "baldur’s gate 3", "players of", "polygon", "warlocks"]}
+{"question_id": "q_2433", "entities": ["techcrunch"]}
+{"question_id": "q_2434", "entities": ["alameda", "fortune, the verge", "ftx", "jane street", "techcrunch"]}
+{"question_id": "q_2435", "entities": ["eu", "israel", "palestinian", "techcrunch"]}
+{"question_id": "q_2437", "entities": ["fortune", "silicon valley", "techcrunch"]}
+{"question_id": "q_2438", "entities": ["fortune", "ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2445", "entities": ["google", "techcrunch", "the age on"]}
+{"question_id": "q_2458", "entities": ["caroline ellison's", "fortune", "ftx"]}
+{"question_id": "q_2463", "entities": ["the age' and 'techcrunch"]}
+{"question_id": "q_2469", "entities": ["techcrunch"]}
+{"question_id": "q_2472", "entities": ["google", "techcrunch"]}
+{"question_id": "q_2483", "entities": ["the federal reserve", "the sydney morning herald"]}
+{"question_id": "q_2484", "entities": ["smu", "sporting news", "the marshall thundering herd"]}
+{"question_id": "q_2485", "entities": ["caroline ellison", "fortune", "ftx", "sam bankman-fried", "sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2486", "entities": ["scott hurff's", "techcrunch"]}
+{"question_id": "q_2487", "entities": ["polygon", "the steam deck", "valve"]}
+{"question_id": "q_2495", "entities": ["ai", "fortune", "openai", "techcrunch"]}
+{"question_id": "q_2501", "entities": ["mlb", "ryan blaney", "sporting news"]}
+{"question_id": "q_2504", "entities": ["fortune", "techcrunch"]}
+{"question_id": "q_2506", "entities": ["hamas", "techcrunch", "the european union"]}
+{"question_id": "q_2508", "entities": ["sporting news", "sportsbooks", "the nba rookie"]}
+{"question_id": "q_2510", "entities": ["fortune", "gaza", "israel"]}
+{"question_id": "q_2513", "entities": ["aaron", "jerry dipoto", "justin verlander", "sporting news", "trea turner", "xander bogaerts"]}
+{"question_id": "q_2515", "entities": []}
+{"question_id": "q_2522", "entities": ["apple", "google", "google search", "iphone", "techcrunch", "the verge on apple's"]}
+{"question_id": "q_2525", "entities": ["jada and will smith's", "jada pinkett smith", "the independent - life and style", "will smith"]}
+{"question_id": "q_2534", "entities": ["sam bankman-fried's", "techcrunch"]}
+{"question_id": "q_2536", "entities": ["guardian", "sporting news", "tyreek hill"]}
+{"question_id": "q_2537", "entities": ["the federal reserve", "the sydney morning herald"]}
+{"question_id": "q_2542", "entities": ["the independent - life and style"]}
+{"question_id": "q_2548", "entities": ["bonus bet", "sporting news", "vermont"]}
+{"question_id": "q_2554", "entities": ["cnbc", "ftx", "sam bankman-fried", "techcrunch", "world business news"]}

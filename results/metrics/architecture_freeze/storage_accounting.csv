@@ -1,0 +1,4 @@
+configuration,retrieval_bytes,retrieval_mib,historical_total_bytes,passage_text_bytes
+int8_fast_semantic_all,7211011,6.876955986022949,17023145,9812134
+unified_residual4,4888800,4.662322998046875,14700934,9812134
+unified_packed4,4675573,4.4589738845825195,14487707,9812134

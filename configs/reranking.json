@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "method": "cross_encoder",
+  "capacities": [
+    32,
+    64,
+    128
+  ],
+  "budgets": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "scoring": {
+    "model": "BAAI/bge-reranker-base",
+    "export": "OpenVINO/bge-reranker-base-int8-ov",
+    "revision": "fa2fc778d48734c65cab7c8c287969e5fb2dfa52",
+    "device": "GPU",
+    "precision": "ov-gpu-int8",
+    "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+    "batch_size": 32,
+    "threads": 7,
+    "max_pair_tokens": 512,
+    "score": "Raw sequence-classification logit.",
+    "tokenizer": "XLMRobertaTokenizer"
+  },
+  "model_files": {
+    "config.json": {
+      "sha256": "32bf690cdca12a68aa0373d8c3d1568778727d051fae6a1704c107ea1f413201",
+      "bytes": 759
+    },
+    "openvino_config.json": {
+      "sha256": "441990ee6b22a59666e7f5ab65fdf357dfab5574fb62f0b50b896bddbafd8e11",
+      "bytes": 568
+    },
+    "openvino_model.bin": {
+      "sha256": "1d691ae0c9415fdbb20cb98d18d7d26d431e51107e661eb75f1f56fde8e5a37a",
+      "bytes": 279417686
+    },
+    "openvino_model.xml": {
+      "sha256": "9ddfb4e8dbd66eb58cd6760a1bae8cc4ec8e5ee8a27bf323e72f5d1daec31d58",
+      "bytes": 616491
+    },
+    "sentencepiece.bpe.model": {
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "bytes": 5069051
+    },
+    "special_tokens_map.json": {
+      "sha256": "66e573bfc6c3b062381e41274f7fd4143daaf01926888ffbd880c87aa6368443",
+      "bytes": 963
+    },
+    "tokenizer.json": {
+      "sha256": "14917dd757b81bc44d4af6b028367351702656670c1954e055dabdfcf21593cf",
+      "bytes": 17082798
+    },
+    "tokenizer_config.json": {
+      "sha256": "8f0e65f245d8e127fb2796272e044e0764601b02237f2089b03b24ea317398c4",
+      "bytes": 1201
+    }
+  },
+  "text_pair": [
+    "verbatim question",
+    "verbatim passage text"
+  ],
+  "tokenizer_settings": {
+    "max_length": 512,
+    "truncation": "longest_first",
+    "add_special_tokens": true,
+    "pad": "longest in each batch",
+    "sort_batch_by": "encoded length, preserving input order for equal lengths"
+  },
+  "score_order": "descending raw sequence-classification logit",
+  "ties": [
+    "original candidate rank ascending",
+    "passage id ascending"
+  ],
+  "shortfall": "return available prefix and explicit deficit",
+  "cache_identity": "Phase 1 score_key using question ID, passage ID, full scoring configuration and query/text digest",
+  "inference": {
+    "performance_hint": "LATENCY",
+    "local_files_only": true,
+    "load": "lazy",
+    "device_fallback": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "int8_fast_semantic_all",
+  "index": "data/processed/indexes/fast/compact_int8_66581943fec39f6d3e.npz",
+  "runtime": {
+    "name": "compact_int8",
+    "mode": "sparse",
+    "leaf": "int8",
+    "route": "entry",
+    "hybrid": true,
+    "partition": "hier",
+    "source": "hier_int8",
+    "compact": true,
+    "fast_int8": true,
+    "einsum_int8": true,
+    "semantic_weight": 0.9,
+    "semantic_all": true
+  }
+}
